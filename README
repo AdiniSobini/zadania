@@ -1,0 +1,38 @@
+Zadanie 1
+Napisz program, który poprosi Użytkownika o podanie ceny netto produktu (liczba
+rzeczywista) oraz liczby kupowanych sztuk (liczba całkowita). Obie wartości muszą być
+większe od zera. Jeśli podano niepoprawne dane, program wyświetla odpowiedni komunikat
+i kończy działanie. Należy zastosować obsługę wyjątków try..except.
+Program oblicza wartość netto zamówienia oraz wartość brutto zamówienia, uwzględniając
+podatek VAT w wysokości 23%.
+Jeśli wartość brutto zamówienia wynosi co najmniej 200 zł, Użytkownik otrzymuje rabat w
+wysokości 10% wartości brutto.
+Program powinien wyświetlić w czytelny sposób wartość netto, wartość brutto przed
+rabatem oraz ostateczną kwotę do zapłaty. Wszystkie kwoty należy wyświetlić z
+dokładnością do dwóch miejsc po przecinku.
+Zadanie 2
+Napisz program, który w pętli while będzie prosił Użytkownika o podawanie imion. Operacja
+ma być powtarzana tak długo, aż zostanie wpisane słowo STOP (niezależnie od wielkości
+liter).
+Program powinien sprawdzać, czy podane imię składa się wyłącznie z liter. Jeśli nie,
+wyświetla odpowiedni komunikat i prosi o podanie kolejnego imienia.
+Poprawnie wprowadzone imiona należy zapisać w liście w taki sposób, aby pierwsza litera
+każdego imienia była wielka, a pozostałe małe.
+Po zakończeniu wprowadzania danych program powinien:
+ wyświetlić wszystkie zapisane imiona wraz z numerami porządkowymi,
+ wyświetlić liczbę wprowadzonych imion,
+ wyświetlić wszystkie różne imiona (bez powtórzeń),
+ zapisać zawartość listy do pliku imiona.txt, każde imię w osobnym wierszu.
+Słowa STOP nie należy uwzględniać w wynikach.
+Zadanie 3
+Napisz program, który za pomocą biblioteki numpy wygeneruje tablicę zawierającą 15
+losowych liczb całkowitych z zakresu 0..50.
+Napisz funkcję analizuj(dane), która przyjmuje tablicę liczb i zwraca jej wartość minimalną,
+maksymalną oraz średnią arytmetyczną.
+Program powinien wywołać funkcję i wyświetlić w czytelny sposób wygenerowaną tablicę
+oraz otrzymane wyniki.
+Następnie za pomocą biblioteki matplotlib należy narysować wykres liniowy przedstawiający
+wartości kolejnych elementów tablicy (numerowanych od 1 do 15) oraz poziomą linię
+przerywaną oznaczającą ich średnią arytmetyczną.
+Wykres powinien zawierać opisane osie, tytuł, legendę oraz siatkę. Wykres należy zapisać do
+pliku wykres.png i wyświetli
